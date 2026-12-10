@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff7f2">
+    <title>Улыбнись — цитаты и шутки</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-mark">☺</span>
+            <span>улыбнись</span>
+        </a>
+        <nav class="nav-links" aria-label="Навигация">
+            <button class="nav-button active" id="quotesNav" type="button">Цитаты</button>
+            <button class="nav-button" id="jokesNav" type="button">Шутки</button>
+            <button class="nav-button" id="savedNav" type="button">Избранное <span id="savedCount">0</span></button>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">ТВОЯ МИНУТКА ПОЗИТИВА</p>
+                <h1>Немного радости<br><span>каждый день.</span></h1>
+                <p class="subtitle">Вдохновляющие слова и лёгкий юмор — просто нажми на кнопку.</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="sun-shape"></div>
+                <div class="smile-face">
+                    <span class="eye eye-left"></span>
+                    <span class="eye eye-right"></span>
+                    <span class="smile-mouth"></span>
+                </div>
+                <span class="spark spark-left">✦</span>
+                <span class="spark spark-right">✧</span>
+                <span class="heart-shape">♥</span>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <section class="generator-card">
+                <div class="tabs">
+                    <button class="tab-button active" id="quoteTab" type="button">✦ Цитаты</button>
+                    <button class="tab-button" id="jokeTab" type="button">☺ Шутки и анекдоты</button>
+                </div>
+
+                <div class="quote-content">
+                    <p class="content-eyebrow" id="contentEyebrow">НЕМНОГО ВДОХНОВЕНИЯ</p>
+                    <div class="quote-row">
+                        <span class="quote-mark" aria-hidden="true">“</span>
+                        <div>
+                            <p class="quote-text" id="contentText">Маленькие шаги каждый день приводят к большим результатам.</p>
+                            <p class="quote-author" id="contentAuthor">— Напоминание для тебя</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="category-row">
+                    <div>
+                        <p class="mini-label">ТЕМА</p>
+                        <span class="category-chip" id="categoryChip">Вдохновение</span>
+                    </div>
+                    <button class="save-button" id="saveButton" type="button" aria-label="Добавить в избранное">♡</button>
+                </div>
+
+                <div class="actions">
+                    <button class="primary-button" id="newButton" type="button">Новая цитата <span>✦</span></button>
+                    <button class="copy-button" id="copyButton" type="button">▢ Скопировать</button>
+                </div>
+                <p class="form-message" id="formMessage" role="status"></p>
+            </section>
+
+            <aside class="side-column">
+                <section class="spark-card">
+                    <div class="spark-illustration" aria-hidden="true">
+                        <span class="spark-ball">✦</span>
+                        <span class="spark-orbit"></span>
+                        <span class="spark-small">✧</span>
+                    </div>
+                    <p class="side-label">МАЛЕНЬКОЕ НАПОМИНАНИЕ</p>
+                    <p class="side-quote">Улыбка — это маленькая вещь, которая может изменить весь день.</p>
+                    <p class="side-caption">Пусть сегодня будет хорошим.</p>
+                </section>
+            </aside>
+        </div>
+
+        <section class="saved-panel" id="savedPanel" hidden>
+            <div class="saved-heading">
+                <h2>Избранное</h2>
+                <span>Твои сохранённые записи</span>
+            </div>
+            <p id="savedEmpty">Пока здесь ничего нет. Сохрани понравившуюся цитату или шутку.</p>
+            <ul id="savedList"></ul>
+        </section>
+
+        <footer class="footer">
+            <span>улыбнись ☺</span>
+            <span>Хорошее настроение начинается с мелочей.</span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
